@@ -1,0 +1,4 @@
+fleet,case,max_line_loading_pct,hours_any_line_over_100,overload_mwh,hours_any_line_over_90,lines_ever_over_100,fleet_twh,west_share_pct,cost_chg_pct,co2_marginal_chg_pct,system_peak_add_mw,energy_chg_pct
+hosting-based,unscheduled,103.86011323867699,15,224.25569380854898,264,3,29.835383277750385,0.0,0.0,0.0,4354.116202629579,0.0
+hosting-based,base (reasoning cut allowed),100.0,0,0.0,275,0,29.312266007187507,0.0,-3.4602599789597788,-4.400549315504243,3564.3590179946186,-1.7533452333859945
+hosting-based,equal service (no reasoning cut),100.00000000000003,2,3.996802888650565e-13,276,1,29.77018815353815,0.0,-1.75859121973162,-2.829013470169117,3674.528965852791,-0.2185161276639369

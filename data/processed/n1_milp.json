@@ -1,0 +1,173 @@
+{
+  "fleet_gw": {
+    "ADANA_Yumurtalik": 0.25,
+    "ANKARA_Nallihan": 0.5,
+    "ARTVIN_Borcka": 0.25,
+    "ARTVIN_Merkez": 0.25,
+    "CANAKKALE_Biga": 0.25,
+    "CANAKKALE_Lapseki": 0.25,
+    "DENIZLI_Pamukkale": 0.25,
+    "DUZCE_Merkez": 0.25,
+    "GIRESUN_Tirebolu": 0.5,
+    "HATAY_Antakya": 0.25,
+    "IZMIR_Aliaga": 0.25,
+    "KAHRAMANMARAS_Andirin": 0.25,
+    "KIRIKKALE_Merkez": 0.25,
+    "MANISA_Soma": 0.25,
+    "RIZE_Kalkandere": 0.25,
+    "SINOP_Boyabat": 0.25,
+    "TEKIRDAG_Corlu": 0.25,
+    "ZONGULDAK_Merkez": 0.25
+  },
+  "sites": 18,
+  "normal_max_loading_pct": 0.0,
+  "full_year": {
+    "overloaded_hours": 0,
+    "overload_mwh": 0.0,
+    "max_loading_pct": 98.32722316240145
+  },
+  "n1_excess_mw_modelled": 2928.9088798130356,
+  "previous_milp_max_loading_pct": 91.82825309054815,
+  "rounds": [
+    {
+      "round": 1,
+      "normal_cons": 600,
+      "n1_cons": 0,
+      "z_pct": 100.0,
+      "normal_viol": 0,
+      "n1_viol_hours": 2956,
+      "worst_n1_ratio": 1.2361233441410866,
+      "sec": 2
+    },
+    {
+      "round": 2,
+      "normal_cons": 600,
+      "n1_cons": 400,
+      "z_pct": 0.0,
+      "normal_viol": 300,
+      "n1_viol_hours": 1385,
+      "worst_n1_ratio": 1.1017201161678425,
+      "sec": 5
+    },
+    {
+      "round": 3,
+      "normal_cons": 785,
+      "n1_cons": 800,
+      "z_pct": 0.0,
+      "normal_viol": 300,
+      "n1_viol_hours": 3377,
+      "worst_n1_ratio": 1.1115500163702619,
+      "sec": 9
+    },
+    {
+      "round": 4,
+      "normal_cons": 843,
+      "n1_cons": 1200,
+      "z_pct": 0.0,
+      "normal_viol": 300,
+      "n1_viol_hours": 6612,
+      "worst_n1_ratio": 1.3747900061568772,
+      "sec": 19
+    },
+    {
+      "round": 5,
+      "normal_cons": 963,
+      "n1_cons": 1600,
+      "z_pct": 0.0,
+      "normal_viol": 300,
+      "n1_viol_hours": 5497,
+      "worst_n1_ratio": 1.102453467518576,
+      "sec": 26
+    },
+    {
+      "round": 6,
+      "normal_cons": 978,
+      "n1_cons": 2000,
+      "z_pct": 0.0,
+      "normal_viol": 300,
+      "n1_viol_hours": 2373,
+      "worst_n1_ratio": 1.0930280458627195,
+      "sec": 94
+    },
+    {
+      "round": 7,
+      "normal_cons": 981,
+      "n1_cons": 2400,
+      "z_pct": 0.0,
+      "normal_viol": 300,
+      "n1_viol_hours": 2578,
+      "worst_n1_ratio": 1.1699256117287524,
+      "sec": 151
+    },
+    {
+      "round": 8,
+      "normal_cons": 1001,
+      "n1_cons": 2800,
+      "z_pct": 0.0,
+      "normal_viol": 300,
+      "n1_viol_hours": 2506,
+      "worst_n1_ratio": 1.0901201184181861,
+      "sec": 266
+    },
+    {
+      "round": 9,
+      "normal_cons": 1001,
+      "n1_cons": 3196,
+      "z_pct": 0.0,
+      "normal_viol": 300,
+      "n1_viol_hours": 1805,
+      "worst_n1_ratio": 1.049150585467568,
+      "sec": 486
+    },
+    {
+      "round": 10,
+      "normal_cons": 1005,
+      "n1_cons": 3584,
+      "z_pct": 0.0,
+      "normal_viol": 300,
+      "n1_viol_hours": 980,
+      "worst_n1_ratio": 1.0371308653505447,
+      "sec": 843
+    },
+    {
+      "round": 11,
+      "normal_cons": 1005,
+      "n1_cons": 3738,
+      "z_pct": 0.0,
+      "normal_viol": 300,
+      "n1_viol_hours": 927,
+      "worst_n1_ratio": 1.0500754418462155,
+      "sec": 1240
+    },
+    {
+      "round": 12,
+      "normal_cons": 1016,
+      "n1_cons": 3807,
+      "z_pct": 0.0,
+      "normal_viol": 300,
+      "n1_viol_hours": 964,
+      "worst_n1_ratio": 1.0355265421765596,
+      "sec": 1482
+    },
+    {
+      "round": 13,
+      "normal_cons": 1016,
+      "n1_cons": 3813,
+      "z_pct": 0.0,
+      "normal_viol": 300,
+      "n1_viol_hours": 953,
+      "worst_n1_ratio": 1.0354964178232406,
+      "sec": 1752
+    },
+    {
+      "round": 14,
+      "normal_cons": 1016,
+      "n1_cons": 3827,
+      "z_pct": 0.0,
+      "normal_viol": 300,
+      "n1_viol_hours": 953,
+      "worst_n1_ratio": 1.0354964178232406,
+      "sec": 2074
+    }
+  ]
+}

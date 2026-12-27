@@ -1,0 +1,4 @@
+fleet,case,max_line_loading_pct,hours_any_line_over_100,overload_mwh,hours_any_line_over_90,lines_ever_over_100,fleet_twh,west_share_pct,cost_chg_pct,co2_marginal_chg_pct,system_peak_add_mw,energy_chg_pct
+optimal,unscheduled,92.24236039020285,0,0.0,20,0,29.5063960694359,0.0,0.0,0.0,4276.491378543789,0.0
+optimal,base (reasoning cut allowed),93.39263602587718,0,0.0,32,0,29.004740180859045,0.0,-3.4055296418480707,-4.387474812594972,3415.8511136412635,-1.7001598141512586
+optimal,equal service (no reasoning cut),93.44859864705538,0,0.0,34,0,29.457389572397727,0.0,-1.7053746108207757,-2.8182461290123695,3557.5972873821956,-0.16608770831534336

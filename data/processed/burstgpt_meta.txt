@@ -1,0 +1,6 @@
+Source: BurstGPT_without_fails_2.csv, 3,675,288 requests over 58 whole days
+Token share: API log 92.4%, Conversation log 7.6%
+Chat weekend factor (2 quietest days / other 5): 0.54
+API peak/trough ratio: 2.02
+Chat busiest hour: 16, quietest: 6
+weekend_factor=0.5400

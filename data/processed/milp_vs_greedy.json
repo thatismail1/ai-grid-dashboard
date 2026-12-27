@@ -1,0 +1,67 @@
+{
+  "search_hours": 3435,
+  "candidates": 97,
+  "greedy": {
+    "fleet_gw": {
+      "ADANA_Kozan": 0.25,
+      "AGRI_Merkez": 0.25,
+      "ANTALYA_Dosemealti": 0.5,
+      "ARTVIN_Yusufeli": 0.25,
+      "BATMAN_Merkez": 0.25,
+      "ELAZIG_Keban": 1.0,
+      "KARAMAN_Ermenek": 0.25,
+      "MARDIN_Kiziltepe": 0.25,
+      "MERSIN_Akdeniz": 0.25,
+      "MUGLA_Milas": 0.5,
+      "SINOP_Boyabat": 0.5,
+      "SIRNAK_Silopi": 0.75
+    },
+    "max_loading_pct": 104.6479931422735,
+    "seconds": 1.3,
+    "full_year": {
+      "overloaded_hours": 25,
+      "overload_mwh": 408.88020197370247,
+      "max_loading_pct": 104.6479931422735
+    }
+  },
+  "milp": {
+    "fleet_gw": {
+      "AFYONKARAHISAR_Merkez": 0.25,
+      "ANKARA_Nallihan": 0.25,
+      "ANKARA_Sincan": 0.75,
+      "ARTVIN_Borcka": 0.25,
+      "BALIKESIR_Altieylul": 0.25,
+      "BURSA_Osmangazi": 0.25,
+      "CANKIRI_Kursunlu": 0.5,
+      "ESKISEHIR_Mihaliccik": 0.25,
+      "GIRESUN_Tirebolu": 0.25,
+      "IZMIR_Cesme": 0.5,
+      "KONYA_Eregli": 0.25,
+      "RIZE_Kalkandere": 0.5,
+      "SAMSUN_Terme": 0.25,
+      "SINOP_Boyabat": 0.25,
+      "SIRNAK_Silopi": 0.25
+    },
+    "max_loading_pct": 91.82825309054815,
+    "lower_bound_pct": 91.81908456782001,
+    "seconds": 2.9,
+    "full_year": {
+      "overloaded_hours": 0,
+      "overload_mwh": 0.0,
+      "max_loading_pct": 91.82825309054815
+    }
+  },
+  "gap_points": 12.819740051725361,
+  "rounds": [
+    {
+      "round": 1,
+      "constraints": 620,
+      "milp_z_pct": 91.8282531862682,
+      "true_max_pct": 91.82825309054815,
+      "violated": 0,
+      "mip_gap": 9.984528867794416e-05,
+      "status": 0,
+      "sec": 2
+    }
+  ]
+}

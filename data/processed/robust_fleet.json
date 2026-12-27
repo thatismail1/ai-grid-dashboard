@@ -1,0 +1,110 @@
+{
+  "fleet_gw": {
+    "ADANA_Yumurtalik": 0.25,
+    "ANKARA_Sincan": 1.0,
+    "ANTALYA_Dosemealti": 0.25,
+    "BURSA_Osmangazi": 0.5,
+    "GIRESUN_Tirebolu": 0.5,
+    "IZMIR_Aliaga": 0.25,
+    "KAYSERI_Melikgazi": 0.25,
+    "KIRIKKALE_Merkez": 0.5,
+    "MUGLA_Milas": 0.5,
+    "RIZE_Kalkandere": 0.5,
+    "SAMSUN_Terme": 0.25,
+    "SINOP_Boyabat": 0.25
+  },
+  "sites": 12,
+  "search_z_pct": 101.73697319740387,
+  "dual_bound_pct": 101.72695794292972,
+  "rounds": [
+    {
+      "round": 1,
+      "cons": 1500,
+      "z": 101.73697319740387,
+      "true": 101.73697319740387,
+      "sec": 73
+    }
+  ],
+  "evaluation": {
+    "base": {
+      "robust": {
+        "peak_pct": 95.339,
+        "overloaded_h": 0,
+        "overload_mwh": 0.0
+      },
+      "paper_optimal": {
+        "peak_pct": 91.828,
+        "overloaded_h": 0,
+        "overload_mwh": 0.0
+      },
+      "case_optimum": {
+        "peak_pct": 91.828,
+        "overloaded_h": 0
+      }
+    },
+    "gas-only": {
+      "robust": {
+        "peak_pct": 101.617,
+        "overloaded_h": 14,
+        "overload_mwh": 119.0
+      },
+      "paper_optimal": {
+        "peak_pct": 113.69,
+        "overloaded_h": 66,
+        "overload_mwh": 5274.0
+      },
+      "case_optimum": {
+        "peak_pct": 91.813,
+        "overloaded_h": 0
+      }
+    },
+    "hydro-only": {
+      "robust": {
+        "peak_pct": 101.737,
+        "overloaded_h": 2,
+        "overload_mwh": 65.0
+      },
+      "paper_optimal": {
+        "peak_pct": 103.026,
+        "overloaded_h": 3,
+        "overload_mwh": 78.0
+      },
+      "case_optimum": {
+        "peak_pct": 95.288,
+        "overloaded_h": 0
+      }
+    },
+    "pro-rata": {
+      "robust": {
+        "peak_pct": 96.766,
+        "overloaded_h": 0,
+        "overload_mwh": 0.0
+      },
+      "paper_optimal": {
+        "peak_pct": 94.958,
+        "overloaded_h": 0,
+        "overload_mwh": 0.0
+      },
+      "case_optimum": {
+        "peak_pct": 91.895,
+        "overloaded_h": 0
+      }
+    },
+    "headroom": {
+      "robust": {
+        "peak_pct": 95.388,
+        "overloaded_h": 0,
+        "overload_mwh": 0.0
+      },
+      "paper_optimal": {
+        "peak_pct": 92.903,
+        "overloaded_h": 0,
+        "overload_mwh": 0.0
+      },
+      "case_optimum": {
+        "peak_pct": 91.277,
+        "overloaded_h": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "limit_pu": 0.9,
+  "total_gw": 5.0,
+  "fleet": {
+    "ELAZIG_Keban": 1.0,
+    "SIRNAK_Silopi": 0.75,
+    "ANTALYA_Dosemealti": 0.5,
+    "MUGLA_Milas": 0.5,
+    "SINOP_Boyabat": 0.5,
+    "ADANA_Kozan": 0.25,
+    "AGRI_Merkez": 0.25,
+    "ARTVIN_Yusufeli": 0.25,
+    "BATMAN_Merkez": 0.25,
+    "KARAMAN_Ermenek": 0.25,
+    "MARDIN_Kiziltepe": 0.25,
+    "MERSIN_Akdeniz": 0.25
+  },
+  "full_year_overloaded_hours": 25,
+  "full_year_overload_mwh": 408.8802019737376,
+  "max_loading_pct": 104.64799314227339
+}

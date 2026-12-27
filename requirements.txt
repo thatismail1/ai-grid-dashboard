@@ -1,0 +1,8 @@
+# Packages the dashboard needs (Python 3.13)
+streamlit==1.64.0
+plotly==7.1.0
+pydeck==0.9.3
+pandas==2.3.3
+numpy==2.3.3
+scipy==1.17.1
+pandapower==3.5.5
